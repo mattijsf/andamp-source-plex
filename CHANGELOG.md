@@ -2,6 +2,13 @@
 
 Changes for people who use this source, newest first.
 
+## [0.4.1](https://github.com/mattijsf/andamp-source-plex/compare/v0.4.0...v0.4.1) (2026-12-02)
+
+
+### Changed
+
+* the launcher icon is the source's mark with the cog on the player's green plate, without the old ring ([#8](https://github.com/mattijsf/andamp-source-plex/issues/8)) ([b3162a8](https://github.com/mattijsf/andamp-source-plex/commit/b3162a8c8ec7bc16b3a31c7e4b9cfcf18b74422c))
+
 ## [0.4.0](https://github.com/mattijsf/andamp-source-plex/compare/v0.3.0...v0.4.0) (2026-10-21)
 
 
